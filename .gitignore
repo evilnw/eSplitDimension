@@ -1,0 +1,99 @@
+# Ignore build results for all projects
+**/bin/
+**/obj/
+**/out/
+
+# Ignore user-specific files for all projects
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+**/*.csproj.user
+
+# Ignore logs for all projects
+**/*.log
+**/*.tlg
+
+# Ignore IDE files
+**/.vs/
+**/.idea/
+**/*.VC.db
+**/*.VC.VC.opendb
+
+# Ignore Rider files
+**/.idea/
+**/*.iml
+**/.idea/modules.xml
+**/.idea/workspace.xml
+**/.idea/vcs.xml
+**/.idea/viewSettings.xml
+
+# Ignore compiled files
+**/*.dll
+**/*.exe
+**/*.pdb
+**/*.mdb
+
+# Ignore package directories
+**/packages/
+**/*.nupkg
+**/*.snupkg
+
+# Ignore Visual Studio Code
+**/.vscode/
+
+# Ignore temporary files
+**/*.tmp
+**/*.temp
+**/*.cache
+**/*.config
+**/*.dir
+
+# Ignore Test Results
+**/TestResults/
+
+# Ignore coverage reports
+**/*.coverage
+**/*.coveragexml
+**/coverage.opencover.xml
+**/*.codecov
+
+# Ignore lock files
+**/project.lock.json
+**/project.fragment.lock.json
+
+# Ignore Resharper files
+**/_ReSharper*/
+**/*.DotSettings.user
+
+# Ignore NCrunch
+**/_nCrunch_*
+**/*.ncrunchproject
+
+# Ignore Node.js modules (if used in the project)
+**/node_modules/
+
+# Ignore SQLite database files
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Ignore backup and temporary files
+**/*.bak
+**/*.old
+**/*.orig
+**/*.rej
+**/*.suo
+**/*.swp
+**/*.vi
+**/*.vs
+**/*.vsconfig
+
+# Ignore tools-generated files
+**/Generated_Code/
+
+# Ignore by patterns
+**/*.obj
+**/*.tmp
+**/*.stackdump
+**/*.wlk
